@@ -2,4 +2,4 @@ name = "meal"
 compatibility_date = "2026-12-28"
 
 [assets]
-directory = "./dist"  # 或 "./public" 或 "./build"，取决于你的博客生成器name = "meal"
+directory = "./"  # 或 "./public" 或 "./build"，取决于你的博客生成器name = "meal"
