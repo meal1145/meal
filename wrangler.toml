@@ -1,2 +1,2 @@
 name = "meal"
-pages_build_output_dir = "./dist"   # 根据你博客的实际输出目录修改
+pages_build_output_dir = "./"   # 根据你博客的实际输出目录修改
