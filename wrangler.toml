@@ -1,2 +1,0 @@
-name = "meal"
-pages_build_output_dir = "./public"   # 根据你博客的实际输出目录修改
